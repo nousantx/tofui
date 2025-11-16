@@ -12,8 +12,8 @@ importers:
         specifier: ~0.2.0
         version: 0.2.0
       '@tenoxui/core':
-        specifier: 3.2.0-rc.1
-        version: 3.2.0-rc.1
+        specifier: 3.2.0
+        version: 3.2.0
       tsdown:
         specifier: ^0.16.0
         version: 0.16.4(ms@2.1.3)(typescript@5.9.3)
@@ -165,8 +165,8 @@ packages:
   '@rolldown/pluginutils@1.0.0-beta.50':
     resolution: {integrity: sha512-5e76wQiQVeL1ICOZVUg4LSOVYg9jyhGCin+icYozhsUzM+fHE7kddi1bdiE0jwVqTfkjba3jUFbEkoC9WkdvyA==}
 
-  '@tenoxui/core@3.2.0-rc.1':
-    resolution: {integrity: sha512-1czLNrO95O1DP1pszbckOMlHjJ7nfcdfV6S4n65ZDwowlBS1JkkxH7SWeVkW0fIkdQJ4Dt+3H4Me3VxJo1DYkA==}
+  '@tenoxui/core@3.2.0':
+    resolution: {integrity: sha512-tNLvk+2S0xEI7vNaYmprQqtH243leOeQZ/dR+PzHSqEMKchPpHJYa7EohXNDTQ5B94pcphXPgmXuI+DYZphW/Q==}
 
   '@tybys/wasm-util@0.10.1':
     resolution: {integrity: sha512-9tTaPJLSiejZKx+Bmog4uSubteqTvFrVrURwkmHixBo0G4seD0zUxp98E1DzUBJxLQ3NPwXrGKDiVjwx/DpPsg==}
@@ -461,7 +461,7 @@ snapshots:
 
   '@rolldown/pluginutils@1.0.0-beta.50': {}
 
-  '@tenoxui/core@3.2.0-rc.1': {}
+  '@tenoxui/core@3.2.0': {}
 
   '@tybys/wasm-util@0.10.1':
     dependencies:

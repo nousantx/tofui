@@ -1,4 +1,4 @@
-import { TenoxUI } from './core.js'
+import { TenoxUI } from '@tenoxui/core'
 import { TofuPlugin } from './plugin.js'
 import { Renderer, DEFAULT_LABEL } from './lib/renderer.js'
 import { createMatcher } from './utils/createMatcher.js'
