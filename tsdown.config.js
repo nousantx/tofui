@@ -1,13 +1,12 @@
 import fs from 'node:fs'
 
-const { name, version, license } = JSON.parse(fs.readFileSync('./package.json', 'utf-8'))
+const { name, version, license, author } = JSON.parse(fs.readFileSync('./package.json', 'utf-8'))
 
 export default {
   target: 'es2018',
   entry: 'src/index.js',
-  banner: `//! ${name} v${version} | ${license} (c) ${new Date().getFullYear()} TenoxUI`,
+  banner: `//! ${name} v${version} | ${license} (c) ${new Date().getFullYear()} ${author}`,
   format: ['esm', 'cjs', 'iife'],
-  ignoreWatch: ['tsconfig.tsbuildinfo'],
   minify: false,
   sourcemap: false,
   outputOptions: {

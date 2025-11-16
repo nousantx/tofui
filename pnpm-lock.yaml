@@ -8,9 +8,6 @@ importers:
 
   .:
     devDependencies:
-      '@nguraijs/core':
-        specifier: ~0.2.0
-        version: 0.2.0
       '@tenoxui/core':
         specifier: 3.2.0
         version: 3.2.0
@@ -65,9 +62,6 @@ packages:
 
   '@napi-rs/wasm-runtime@1.0.7':
     resolution: {integrity: sha512-SeDnOO0Tk7Okiq6DbXmmBODgOAb9dp9gjlphokTUxmt8U3liIP1ZsozBahH69j/RJv+Rfs6IwUKHTgQYJ/HBAw==}
-
-  '@nguraijs/core@0.2.0':
-    resolution: {integrity: sha512-ko544r/34jmMgX63RfgH1qtF7JNkIucVJgETXmcRia4YTH6FFuoqsD1c4+cRuRqdYJgoO1EudxQSUZd/qZ8Cmw==}
 
   '@oxc-project/runtime@0.97.0':
     resolution: {integrity: sha512-yH0zw7z+jEws4dZ4IUKoix5Lh3yhqIJWF9Dc8PWvhpo7U7O+lJrv7ZZL4BeRO0la8LBQFwcCewtLBnVV7hPe/w==}
@@ -404,8 +398,6 @@ snapshots:
       '@emnapi/runtime': 1.7.0
       '@tybys/wasm-util': 0.10.1
     optional: true
-
-  '@nguraijs/core@0.2.0': {}
 
   '@oxc-project/runtime@0.97.0': {}
 

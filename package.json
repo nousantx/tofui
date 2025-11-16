@@ -1,16 +1,16 @@
 {
   "name": "tofui",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "A starter for creating a TypeScript package.",
   "type": "module",
   "license": "MIT",
-  "homepage": "https://github.com/tofu#readme",
+  "homepage": "https://github.com/nousantx/tofui#readme",
   "bugs": {
-    "url": "https://github.com/tofu/issues"
+    "url": "https://github.com/nousantx/tofui/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/tofu.git"
+    "url": "git+https://github.com/nousantx/tofui.git"
   },
   "author": "NOuSantx <nousantx@gmail.com>",
   "files": [
@@ -20,18 +20,14 @@
   "module": "./dist/index.mjs",
   "browser": "./dist/index.iife.js",
   "exports": {
-    ".": "./dist/index.mjs",
     "import": "./dist/index.mjs",
-    "require": "./dist/index.cjs",
-    "./package.json": "./package.json"
+    "require": "./dist/index.cjs"
   },
   "scripts": {
-    "build": "tsdown",
-    "dev": "tsdown --watch",
-    "build:prod": "tsdown --minify --sourcemap"
+    "build": "tsdown --minify --sourcemap",
+    "dev": "tsdown --watch src"
   },
   "devDependencies": {
-    "@nguraijs/core": "~0.2.0",
     "@tenoxui/core": "3.2.0",
     "tsdown": "^0.16.0"
   }
